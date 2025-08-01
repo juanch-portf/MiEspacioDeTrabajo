@@ -1,0 +1,60 @@
+package com.mx.AbstractClass;
+
+public class Medico extends Profesionista {
+	
+	private String especialidad;
+	private String consultorio;
+	private int costoConsulta;
+
+	@Override
+	public void trabajar() {
+		System.out.println("Trabajo turnos nocturnos");
+		
+	}
+	
+	public Medico() {
+		
+	}
+
+	public Medico(String nombre, String apellido, int edad, int cedula, String universidad, int experiencia,
+			String especialidad, String consultorio, int costoConsulta) {
+		super(nombre, apellido, edad, cedula, universidad, experiencia);
+		this.especialidad = especialidad;
+		this.consultorio = consultorio;
+		this.costoConsulta = costoConsulta;
+	}
+
+	public String getEspecialidad() {
+		return especialidad;
+	}
+
+	public void setEspecialidad(String especialidad) {
+		this.especialidad = especialidad;
+	}
+
+	public String getConsultorio() {
+		return consultorio;
+	}
+
+	public void setConsultorio(String consultorio) {
+		this.consultorio = consultorio;
+	}
+
+	public int getCostoConsulta() {
+		return costoConsulta;
+	}
+
+	public void setCostoConsulta(int costoConsulta) {
+		this.costoConsulta = costoConsulta;
+	}
+
+	@Override
+	public String toString() {
+		return "Medico [nombre=" + nombre + ", apellido=" + apellido + ", edad=" + edad + ", cedula=" + cedula
+				+ ", universidad=" + universidad + ", experiencia=" + experiencia + ", especialidad=" + especialidad
+				+ ", consultorio=" + consultorio + ", costoConsulta=" + costoConsulta + "]";
+	}
+
+	
+	
+}
